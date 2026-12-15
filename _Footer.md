@@ -1,0 +1,1 @@
+Adapted from the [Archive World Downloader docs](https://wdl.docs.thearchive.world) by The Archive, licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). This wiki is shared under the same license. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
