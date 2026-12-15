@@ -29,7 +29,7 @@ Fix the cause, then run `worldsaver save`. Nothing already written is lost.
 
 - The bot never opened it, or it opened the screen more than 3 seconds after the click. Open it again.
 - Container saving is off. Check `worldsaver status`.
-- It's an ender chest. Those aren't saved.
+- It's an ender chest. Its contents are in `ender_chests/<player>.dat`, not the block.
 
 ## The world opens with no terrain
 

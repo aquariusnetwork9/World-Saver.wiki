@@ -7,7 +7,7 @@ All commands start with `worldsaver`. The short alias is `wsave`. They work in t
 | `worldsaver` | Shows status. Same as `worldsaver status` |
 | `worldsaver on` | Starts saving. Everything already loaded is saved first |
 | `worldsaver off` | Saves everything loaded, then stops |
-| `worldsaver status` | Folder, chunks written, chunks waiting, containers captured, failures |
+| `worldsaver status` | Folder, chunks written, chunks waiting, containers captured, ender chest saves, failures |
 | `worldsaver save` | Writes every chunk the bot has loaded right now |
 | `worldsaver name <name>` | Sets the world folder name. Takes effect right away |
 | `worldsaver name auto` | Goes back to `<server>-<date>` naming |

@@ -12,6 +12,7 @@ world-saver/
     DIM-1/region/    Nether
     DIM1/region/     End
     dimensions/<namespace>/<name>/region/   custom dimensions
+    ender_chests/<player>.dat   ender chest contents
 ```
 
 ## Minecraft 26.3
@@ -26,6 +27,7 @@ world-saver/
     dimensions/minecraft/the_nether/region/
     dimensions/minecraft/the_end/region/
     dimensions/<namespace>/<name>/region/
+    ender_chests/<player>.dat
 ```
 
 The region files are standard Anvil `.mca` files, the same format Minecraft writes. Any world tool that reads Minecraft saves can read them.

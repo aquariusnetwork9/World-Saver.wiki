@@ -12,6 +12,12 @@ Saved: chests, trapped chests, double chests, barrels, shulker boxes, hoppers, d
 
 A double chest opens as one 54-slot screen. World Saver splits it back into its two halves, the same way Minecraft does, so each half gets the right 27 items.
 
+## Ender chests
+
+An ender chest shows the opener's own items, not the block's, so its contents can't go into the world. World Saver writes them to a separate file instead: `ender_chests/<player>.dat` in the world folder, one file per account, updated each time the ender chest is opened or changed while open.
+
+The file is gzipped NBT with `Name`, `UUID`, `LastUpdate` and an `EnderItems` list in the same layout Minecraft uses in player data. Minecraft doesn't load it on its own; open it with an NBT editor to see what was inside, shulker contents included.
+
 ## Opening it again
 
 A newer look always wins. Open a chest again later and the save holds what's in it now, empty slots included.
@@ -21,7 +27,7 @@ If the bot never reopens a chest, its last saved contents stay, even across rest
 ## Not saved
 
 - **Unopened containers.** The server sends nothing about them, so they're saved empty.
-- **Ender chests.** They show the opener's items, not the block's.
+- **Ender chests in the world.** The block is saved empty; its contents go to `ender_chests/` (see above).
 - **Entity containers.** Minecarts with chests, chest boats, donkeys and llamas aren't saved at all, because entities aren't saved.
 - **A screen that opens more than 3 seconds after the click.** On a very laggy server a slow container might be missed. Open it again.
 

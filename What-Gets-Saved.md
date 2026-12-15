@@ -12,9 +12,9 @@ A save is a copy of what the bot was sent, written as it moves. World Saver neve
 ## Not saved
 
 - **Containers the bot never opened.** The server only sends a container's items when a player opens it. An unopened chest is saved as an empty chest.
-- **Ender chests.** They hold the opener's own items, not the block's.
+- **Ender chest contents inside the world.** They hold the opener's own items, so they go to a separate `ender_chests/<player>.dat` file instead. See [Containers](Containers#ender-chests).
 - **Entities.** Mobs, animals, villagers, item frames, paintings, armor stands, minecarts and boats are not saved. Neither are other players.
-- **Your bot's inventory, ender chest, XP and position.** Opening the save puts you in creative at the spot where the bot was when the world was first created.
+- **Your bot's inventory, XP and position.** Opening the save puts you in creative at the spot where the bot was when the world was first created.
 - **Filled maps.**
 - **Pending redstone ticks and other server-only state.** See [Why machines and redstone load stopped](Why-Machines-Load-Stopped).
 
